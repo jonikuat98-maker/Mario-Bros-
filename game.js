@@ -105,8 +105,8 @@ const canvas = document.getElementById('gameCanvas');
         // --- Konstanta Fisika dan Game ---
         const GRAVITY = 0.2;
         const FRICTION = 0.82;
-        const MAX_SPEED = 11;
-        const JUMP_FORCE = -8.5;
+        const MAX_SPEED = 5.5;
+        const JUMP_FORCE = -15;
         const TILE_SIZE = 40;
         let LEVEL_END = 4000;
 
